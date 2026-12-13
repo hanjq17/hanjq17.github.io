@@ -360,9 +360,21 @@ blockquote {
         transition-property: all 0.2s ease-in-out;
       }
 
+      // X logo is an inline SVG (not in the bundled Font Awesome 6.4.0)
+      svg.x-icon {
+        height: 0.85em;
+        width: 0.85em;
+        vertical-align: -0.075em;
+        fill: var(--global-text-color);
+      }
+
       &:hover {
         i::before {
           color: var(--global-theme-color);
+        }
+
+        svg.x-icon {
+          fill: var(--global-theme-color);
         }
       }
     }
@@ -1061,5 +1073,20 @@ nav[data-toggle="toc"] {
     font-size: 0.875rem;
     margin-bottom: 0;
     padding-top: 0.5rem;
+  }
+}
+
+
+// Awards
+
+.awards {
+  margin-top: 2rem;
+
+  h2 {
+    margin-bottom: 1rem;
+  }
+
+  .award-note {
+    color: var(--global-text-color-light);
   }
 }

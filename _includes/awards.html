@@ -1,0 +1,20 @@
+          <div class="awards">
+            <h2>awards</h2>
+            <div class="table-responsive">
+              <table class="table table-sm table-borderless">
+              {% for award in site.data.awards %}
+                <tr>
+                  <th scope="row" style="width: 15%">{{ award.year }}</th>
+                  <td>
+                    {% if award.url -%}
+                      <a href="{{ award.url }}" target="_blank" rel="noopener noreferrer">{{ award.title }}</a>
+                    {%- else -%}
+                      {{ award.title }}
+                    {%- endif %}
+                    {%- if award.note %} <span class="award-note">({{ award.note }})</span>{% endif %}
+                  </td>
+                </tr>
+              {%- endfor %}
+              </table>
+            </div>
+          </div>

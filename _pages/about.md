@@ -14,11 +14,10 @@ social: true  # includes social icons at the bottom of the page
 news: false  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
 selected_papers: true # includes a list of papers marked as "selected={true}"
+awards: true  # includes the list of awards from _data/awards.yml
 
 ---
 
 I am currently a fourth year PhD student at Stanford Computer Science, advised by Prof. [Stefano Ermon](https://cs.stanford.edu/~ermon/). Previously, I obtained B.S. in Computer Science at Tsinghua University, where I was very fortunate to work with Prof. Wenbing Huang.
 
 My core research interests lie in developing **generative models** for data in diverse modalities: discrete data (texts), temporal data (videos), relational data (graphs), and geometric data (molecules and proteins), to name a few. I am particularly interested in **preference optimization** and **inference acceleration** for diffusion/AR models.
-
-Welcome to drop me an email if you want to discuss or collaborate!

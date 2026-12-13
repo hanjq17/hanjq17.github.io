@@ -1,0 +1,19 @@
+# Awards shown on the home page (most recent first).
+# Fields: year, title, url (optional), note (optional)
+
+- year: 2026
+  title: ByteDance Scholarship
+  url: https://scholarship.bytedance.com/en/winner
+  note: 24 recipients globally, 6 in North America
+
+- year: 2026
+  title: Citadel GQS PhD Fellowship, Finalist
+  note: 3 globally
+
+- year: 2026
+  title: Jane Street PhD Fellowship, Honorable Mention
+  url: https://www.janestreet.com/join-jane-street/programs-and-events/grf-profiles-2026/
+
+- year: 2025
+  title: Qualcomm Innovation Fellowship, Finalist
+  url: https://www.qualcomm.com/research/university-relations/innovation-fellowship/finalists
